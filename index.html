@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cartelera de Cine</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        background: #0a0a0a;
+        font-family: 'Montserrat', sans-serif;
+        color: white;
+    }
+
+    header {
+        padding: 30px;
+        text-align: center;
+        background: linear-gradient(to bottom, #111, transparent);
+    }
+
+    header h2 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 600;
+        color: #e50914;
+    }
+
+    header p {
+        max-width: 800px;
+        margin: 15px auto 25px;
+        font-weight: 300;
+        color: #ccc;
+        font-size: 16px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 45px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .cartelera-container {
+        width: 90%;
+        max-width: 1400px;
+        margin: auto;
+        padding: 30px 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 35px;
+    }
+
+    .movie-card {
+        background: #111;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 25px rgba(0,0,0,0.7);
+        transition: transform 0.25s, box-shadow 0.25s;
+        cursor: pointer;
+    }
+
+    .movie-card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+    }
+
+   .movie-card img {
+    width: 100%;
+    height: 420px;          
+    object-fit: contain;    
+    background: #000;      
+    padding: 10px;          
+}
+    .movie-info {
+        padding: 15px;
+    }
+
+    .movie-info h2 {
+        margin: 5px 0 10px;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .horarios span {
+        display: inline-block;
+        background: #e50914;
+        padding: 6px 10px;
+        margin-right: 6px;
+        margin-bottom: 6px;
+        border-radius: 5px;
+        font-weight: 500;
+        color: white;
+        font-size: 13px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>
+        Cine para Adultos William Araujo Porn
+    </h2>
+    <p>
+        Pagina azul de William Araujo que te ofrece peliculas para adultos a cambio de un buen vaso de chicha.
+        Si tienes chicha llama ya a este numero: 04243133796
+    </p>
+    <h1>CARTELERA DE HOY</h1>
+</header>
+
+<div class="cartelera-container">
+
+    <!-- PÓSTER 1 -->
+    <div class="movie-card">
+        <img src="william.jpg" alt="Póster Amor a la Chicha">
+        <div class="movie-info">
+            <h2>Amor a la Chicha</h2>
+            <p>Una historia apasionante y fuera de lo común.</p>
+            <div class="horarios">
+                <span>4:00</span>
+                <span>13:00</span>
+                <span>7:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÓSTER 2 -->
+    <div class="movie-card">
+        <img src="william2.png" alt="Póster The Pampers Chicha 2">
+        <div class="movie-info">
+            <h2>The Pampers Chicha 2</h2>
+            <p>Una secuela llena de humor y situaciones inesperadas.</p>
+            <div class="horarios">
+                <span>4:00</span>
+                <span>13:00</span>
+                <span>7:00</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
